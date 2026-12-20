@@ -1,10 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "beatbh"
-version = "1.0.0"
+version = "1.0.1"
 description = "Can econometric forecasts beat buy & hold? A walk-forward backtest with statistical tests."
+readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Joan Gordó Guardia" }]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "statsmodels>=0.14.1",
+    "arch>=6.3",
+    "scikit-learn>=1.4",
+    "yfinance>=0.2.50",
+    "pyyaml>=6.0",
+    "threadpoolctl>=3.1",
+]
+
+[tool.setuptools]
+packages = ["beatbh"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
